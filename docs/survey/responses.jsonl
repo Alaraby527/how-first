@@ -1,0 +1,5 @@
+// 真实回答一行一条。示例数据仅用于验证链路，跑完请删掉或换成真实数据。
+{"id":"demo-001","createdAt":"2026-12-06T20:00:00Z","channel":"wechat","school":"西浦","grade":"大二","major":"工商管理","selfClass":"C1","recallJobsRaw":"","actions":["什么都没做过"],"confidence":1,"wantToKnow":"我这个专业到底能投什么岗"}
+{"id":"demo-002","createdAt":"2026-12-06T20:05:00Z","channel":"wechat","school":"西浦","grade":"大三","major":"通信工程","selfClass":"C2","recallJobsRaw":"产品经理、运营","actions":["搜过岗位介绍或 JD"],"confidence":3,"wantToKnow":"每天到底在干什么"}
+{"id":"demo-003","createdAt":"2026-12-06T20:10:00Z","channel":"xiaohongshu","school":"苏州大学","grade":"大四","major":"会计学","selfClass":"C3","recallJobsRaw":"会计、审计、税务","actions":["问过学长学姐 / 老师 / 家里人"],"confidence":2,"wantToKnow":"转行还能去哪，要从哪一步开始"}
+{"id":"demo-004","createdAt":"2026-12-06T20:15:00Z","channel":"offline","school":"西浦","grade":"大一","major":"","selfClass":"C4","recallJobsRaw":"产品、运营、市场、财务、行政","actions":["搜过岗位介绍或 JD","参加过宣讲会 / 招聘会"],"confidence":4,"wantToKnow":"这个岗位三年后还在不在"}

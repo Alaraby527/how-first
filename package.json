@@ -1,0 +1,45 @@
+{
+  "name": "zhidebian",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "职得辩 — 把招聘语言翻译成工作语言，帮大学生排除一个方向",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "npm run typecheck && npm run build --workspace apps/web --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx scripts/eval.ts",
+    "db:init": "tsx packages/db/src/init.ts",
+    "seed": "tsx packages/db/src/seed.ts",
+    "dev:api": "tsx watch apps/api/src/server.ts",
+    "dev:web": "npm run dev --workspace apps/web",
+    "start": "tsx apps/api/src/server.ts",
+    "test:node": "node --experimental-strip-types --test \"apps/api/test/*.test.ts\"",
+    "survey": "tsx scripts/survey.ts",
+    "survey:import": "tsx scripts/survey.ts import",
+    "survey:tally": "tsx scripts/survey.ts tally",
+    "survey:demo": "tsx scripts/survey.ts demo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.17",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.6.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "zod": "^3.24.1"
+  }
+}

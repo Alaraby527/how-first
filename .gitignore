@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/*.db
+data/*.db-*
+.env
+.env.*
+*.log
+.DS_Store
+
+# 本地 npm 缓存（217M）与调试产物，不入库
+.npm-cache/
+.scratch/
+.vibe-scratch/
